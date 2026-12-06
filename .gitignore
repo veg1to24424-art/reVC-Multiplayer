@@ -364,3 +364,20 @@ codewarrior/Release/
 codewarrior/Debug/
 
 src/extras/GitSHA1.cpp
+
+build/
+bin/
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+*.img
+*.dff
+*.txd
+*.wav
+*.mp3
+models/
+audio/
+anim/
+data/*.dat
